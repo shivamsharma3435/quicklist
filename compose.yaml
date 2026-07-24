@@ -1,0 +1,9 @@
+services:
+  quicklist:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: quicklist
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
